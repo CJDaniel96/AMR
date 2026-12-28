@@ -1,0 +1,10 @@
+{
+    "pkg_type": ["R0603"],
+    "ai_defect": ["Wrong Part", "Shift", "Missing"],
+    "view": "top",
+    "yolo_model_path": "models/best.pt",
+    "confidence": 0.25,
+    "target_classes": null,
+    "center_tolerance": [0.10, 0.10],
+    "anomaly_model_path": "models/R0603"
+}

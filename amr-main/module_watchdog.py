@@ -17,7 +17,7 @@ class FileHandler(FileSystemEventHandler):
         if event.is_directory or event.event_type not in {"created", "modified", "moved"}:
             return
         path = Path(event.dest_path if event.event_type == "moved" else event.src_path)
-        if path.suffix.lower() not in {".py", ".json", ".pt", ".pth"}:
+        if path.suffix.lower() not in {".py", ".json", ".pt", ".pth", ".ckpt"}:
             return
         with self.lock:
             try:

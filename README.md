@@ -22,6 +22,7 @@ uv 只對 Windows 的 torch 和 torchvision 使用 [PyTorch CUDA 12.8 套件庫]
 - `amr-main/configs.json` 內的 `folder_path` 和 `site_info.modules` 是範例。請改成現場資料夾與實際模組的完整路徑，移除未部署的模組項目，再執行 `amr-main\amr_main.bat`。
 - `amr-main/modules` 的 ZJ_IC 和 ZJ_ChipRC 是範例。新增 YOLO 模組統一使用 `from ultralytics import YOLO` 和 `model.predict(...)`。參考 [Ultralytics 偵測結果格式](https://docs.ultralytics.com/modes/predict/)。
 - ZJ_ChipRC 需自行提供相容的 Ultralytics 偵測權重，預設位置為 `amr-main/modules/ZJ_ChipRC/models/best.pt`。可在模組的 `configs.json` 修改 `yolo_model_path`。請確認類別名稱與範例的判定規則相符。
+- [JQ_C13SiPSMT2Inspection 部署說明](amr-main/modules/JQ_C13SiPSMT2Inspection/README.md) 適用於先以 YOLO 定位中心元件、裁切後再做異常檢測的流程。啟用時請執行 `amr-main\amr_main.bat dino`。
 - XML 正規化使用 `NormalizationForDB/start.bat`。啟動前可執行 `uv run --no-sync aoi-normalizer --config NormalizationForDB/config/zj_z36_holly.json --check-config` 檢查設定。
 
 ## 更新依賴
