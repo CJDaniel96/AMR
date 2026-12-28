@@ -1,16 +1,18 @@
 import json
-import torch
 from pathlib import Path
+
+import torch
+from ultralytics import YOLO
 
 
 class ZJ_ChipRC:
     """
-    ZJ_ChipRC class for performing object detection using YOLOv5.
+    ZJ_ChipRC class for performing object detection using Ultralytics YOLO.
 
     Attributes:
         name (str): The name of the ZJ_ChipRC instance.
         configs (dict): The configuration parameters loaded from 'configs.json'.
-        model (torch.nn.Module): The YOLOv5 model for object detection.
+        model (YOLO): The Ultralytics YOLO model for object detection.
         device (torch.device): The device on which the model is loaded.
     """
     def __init__(self) -> None:
@@ -20,9 +22,9 @@ class ZJ_ChipRC:
         self.name = 'ZJ_ChipRC'
         self.configs = self._get_configs()
         self.yolo_model_path = Path(__file__).parent / self.configs['yolo_model_path']
-        self.model = torch.hub.load(self.configs['yolov5_dir'], 'custom', path=self.yolo_model_path, source='local')
-        self.model.conf = 0.25
-        self.model.cuda()
+        if not self.yolo_model_path.is_file():
+            raise FileNotFoundError(self.yolo_model_path)
+        self.model = YOLO(self.yolo_model_path)
         self.device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
         
     def _get_configs(self):
@@ -47,8 +49,10 @@ class ZJ_ChipRC:
         Returns:
             tuple: A tuple containing the prediction result ('OK' or 'NG') and the specific defect type.
         """
-        result = self.model(image_path).pandas().xyxy[0][['name', 'confidence']]
-        cls_list = result['name'].unique()
+        result = self.model.predict(
+            source=image_path, conf=0.25, device=self.device, verbose=False
+        )[0]
+        cls_list = {result.names[int(idx)] for idx in result.boxes.cls.tolist()}
         comp_name = Path(image_path).name.split('@')[1].split('_')[0]
         if len(cls_list) == 1 and self.configs['ok_label'] in cls_list:
             return 'OK', 'OK'

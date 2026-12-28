@@ -1,16 +1,8 @@
-@ECHO 
-C:
-CD  C:\\Users\\SFIS_USER\\anaconda3\\envs\\amr\\Scripts
-Call activate.bat
-
-CD /D D:
-CD D:\\richard\\AMR_Main
-python AMR_main.py
-if %errorlevel% == 0 (
-    echo Python execution succeeded.
-) else (
-    echo Python execution failed.
-    exit
-)
-exit
-ECHO finish
+@echo off
+setlocal
+pushd "%~dp0" || exit /b 1
+set "PYTHONUTF8=1"
+uv run --locked --no-dev python main.py
+set "AMR_EXIT_CODE=%ERRORLEVEL%"
+popd
+exit /b %AMR_EXIT_CODE%

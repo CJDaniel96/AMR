@@ -14,7 +14,6 @@
         "L01005": ["L501", "L509", "L510", "L511", "L505", "C508", "R401", "C504", "R601", "R603"],
         "L0201": ["EF300", "EF302", "EF301"]		
     }, 
-    "yolov5_dir": "algorithm/yolov5",
-    "yolo_model_path": "models/yolov5/best.pt", 
+    "yolo_model_path": "models/best.pt",
     "ok_label": "Comp"
 }
