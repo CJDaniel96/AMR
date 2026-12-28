@@ -1,0 +1,11 @@
+{
+    "ai_defect": ["Shift", "Missing", "Polarity"], 
+    "pkg_type": {
+        "IC":["U500", "U501", "U600", "U601"]    
+    },
+    "num_classes": 5,
+    "cls_model_path": "models/mobilenetv2/MobileNet_v2_epoch39_0224-1159_ACC0.9748.pt",
+    "classes_name": ["Break", "Missing", "OK", "Particle", "Shift"],
+    "mean": [0.3248, 0.3176, 0.3038],
+    "std": [0.2565, 0.2558, 0.2521]
+}

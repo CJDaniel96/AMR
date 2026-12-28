@@ -1,0 +1,25 @@
+{
+    "folder_path": {
+        "input_xml_folder": "D:/Daniel/Project/Code/AMR/test/XML",
+        "sfctemp_folder": "D:/Daniel/Project/Code/AMR/test/sfcTemp",
+        "panel_folder": "D:/Daniel/Project/Code/AMR/test/panel_folder",
+        "ai_result_folder": "D:/Daniel/Project/Code/AMR/test/ai_result_folder",
+        "output_xml_folder": "D:/Daniel/Project/Code/AMR/test/AI_FED2ARS_backup",
+        "ai_result_backup_folder": "D:/Daniel/Project/Code/AMR/test/ai_result_backup"
+    },
+    "site_info":{
+        "site": "ZJ",
+        "modules": {
+            "ZJ_ChipRC": "D:/Daniel/Project/Code/AMR/ZJ/amrforzj/modules/ZJ_ChipRC/ZJ_ChipRC.py",
+            "ZJ_IC": "D:/Daniel/Project/Code/AMR/ZJ/amrforzj/modules/ZJ_IC/ZJ_IC.py",
+            "ZJ_MC": "D:/Daniel/Project/Code/AMR/ZJ/amrforzj/modules/ZJ_MC/ZJ_MC.py",
+            "ZJ_SAW": "D:/Daniel/Project/Code/AMR/ZJ/amrforzj/modules/ZJ_SAW/ZJ_SAW.py",
+            "ZJ_WLCSP567L": "D:/Daniel/Project/Code/AMR/ZJ/amrforzj/modules/ZJ_WLCSP567L/ZJ_WLCSP567L.py",
+            "ZJ_XTAL": "D:/Daniel/Project/Code/AMR/ZJ/amrforzj/modules/ZJ_XTAL/ZJ_XTAL.py"
+        }
+    },
+    "settings": {
+        "debug_mode": true
+    }
+}
+

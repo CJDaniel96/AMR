@@ -1,0 +1,86 @@
+import json
+import torch
+from pathlib import Path
+
+
+class ZJ_ChipRC:
+    """
+    ZJ_ChipRC class for performing object detection using YOLOv5.
+
+    Attributes:
+        name (str): The name of the ZJ_ChipRC instance.
+        configs (dict): The configuration parameters loaded from 'configs.json'.
+        model (torch.nn.Module): The YOLOv5 model for object detection.
+        device (torch.device): The device on which the model is loaded.
+    """
+    def __init__(self) -> None:
+        """
+        Initialize the ZJ_ChipRC instance.
+        """
+        self.name = 'ZJ_ChipRC'
+        self.configs = self._get_configs()
+        self.yolo_model_path = Path(__file__).parent / self.configs['yolo_model_path']
+        self.model = torch.hub.load(self.configs['yolov5_dir'], 'custom', path=self.yolo_model_path, source='local')
+        self.model.conf = 0.25
+        self.model.cuda()
+        self.device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+        
+    def _get_configs(self):
+        """
+        Load configuration parameters from 'configs.json'.
+
+        Returns:
+            dict: The loaded configuration parameters.
+        """
+        configs_file = Path(__file__).parent / 'configs.json'
+        with open(configs_file, 'r') as f:
+            configs = json.load(f)
+        return configs
+
+    def yolo_predict(self, image_path): 
+        """
+        Perform YOLO object detection on an image.
+
+        Args:
+            image_path (str): Path to the input image.
+
+        Returns:
+            tuple: A tuple containing the prediction result ('OK' or 'NG') and the specific defect type.
+        """
+        result = self.model(image_path).pandas().xyxy[0][['name', 'confidence']]
+        cls_list = result['name'].unique()
+        comp_name = Path(image_path).name.split('@')[1].split('_')[0]
+        if len(cls_list) == 1 and self.configs['ok_label'] in cls_list:
+            return 'OK', 'OK'
+        elif 'Missing' in cls_list:
+            return 'NG', 'Missing'
+        elif 'PartofComp' in cls_list:
+            return 'NG', 'PartofComp'
+        elif 'Particle' in cls_list:
+            return 'NG', 'Particle'
+        elif 'Shift' in cls_list:
+            return 'NG', 'Shift'
+        elif 'Billboard' in cls_list:
+            return 'NG', 'Billboard'
+        elif 'Flipover' in cls_list:
+            if (comp_name in self.configs['pkg_type']['C0201']) or (comp_name in self.configs['pkg_type']['C01005']):
+                return 'OK', 'Flipover'
+            else:
+                return 'NG', 'Flipover'
+        else:
+            return 'NG', 'Others'
+                
+    def predict(self, data):
+        """
+        Perform object detection prediction on input data.
+
+        Args:
+            data (dict): Input data containing the 'side' image path.
+
+        Returns:
+            tuple: A tuple containing the prediction result ('OK' or 'NG') and the specific defect type.
+        """
+        side = data["side"]
+        answer = self.yolo_predict(side)
+
+        return answer

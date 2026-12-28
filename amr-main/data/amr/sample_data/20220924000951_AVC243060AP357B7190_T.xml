@@ -1,0 +1,862 @@
+<Panel cModel="2103-19010X-XXT" LotNo="" StationId="LX0959162000" fdate="2022/09/24 00:09:51" CycleTime="23.8" Operator=" " ConfirmTime="2022/09/24 00:09:51" Status="FAIL" Machine="AOI" Carrier="AVC243060AP357B7190">
+<Board imulti="1" TopBtm="T" BoardSN="f854bd05-04b2-491b-9658-a4a9f3391839" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="2" TopBtm="T" BoardSN="2a5789f0-ae41-4b39-a403-bf4507571638" Status="PASS" TotalComp="59" FailComp="0">
+</Board>
+<Board imulti="3" TopBtm="T" BoardSN="25186652-78d2-4f92-ac77-0167c73c50c6" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="4" TopBtm="T" BoardSN="d79f4fae-4c5a-4c1f-a772-293ce1bd461c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="5" TopBtm="T" BoardSN="a1f2a077-4d96-4025-9ce7-29293a5fdcd1" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="6" TopBtm="T" BoardSN="37e14305-c69c-4659-ba4c-f5948d948775" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="7" TopBtm="T" BoardSN="124b6e08-5e6b-491f-bfa7-415818979bcf" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="8" TopBtm="T" BoardSN="b96e7a60-e57f-4c81-a8fc-74aa960ff32a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="9" TopBtm="T" BoardSN="abf6f82b-2a07-4611-8f15-3a0701b305fd" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="10" TopBtm="T" BoardSN="2ad176cb-9d8b-4cc1-a4a8-c2509ae83b01" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="11" TopBtm="T" BoardSN="9355116a-b531-458b-a976-7cc7246faa24" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="FL500_11" TB="T" Type="28-300461-03" PackageType=" " Status="FAIL" MachineDefect="Polarity" ConfirmDefect="" AI_result="" PartNo="SAW_SKY85902_NS_1-5">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@FL500_11_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@FL500_11_side.jpeg" X1="250.59226063938" Y1="101.67315847855" X2="" Y2="" Camera="1" Angle="90" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Polarity" X1="250.59226063938" Y1="101.67315847855" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@FL500_11_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@FL500_11_side.jpeg" WindowInfo="" Name="" />
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Polarity" X1="250.59226063938" Y1="101.67315847855" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@FL500_11_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@FL500_11_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="12" TopBtm="T" BoardSN="914eda77-918b-4ee9-bdcf-96bbe4080475" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="13" TopBtm="T" BoardSN="7b6b62bf-a7ba-4c56-816c-93dd83fbb30c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="14" TopBtm="T" BoardSN="3272cbb5-1cd5-443b-884c-6ca5002128d0" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="15" TopBtm="T" BoardSN="9e9eaab0-5e96-4a5b-beb9-7cd250bbbf85" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="16" TopBtm="T" BoardSN="071456d0-6160-40ee-8791-3cab16d8e613" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="17" TopBtm="T" BoardSN="92197a83-50cd-4f58-9f8b-d3effae44f77" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="18" TopBtm="T" BoardSN="888d4711-390d-44b2-9893-1cff32c0f525" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="19" TopBtm="T" BoardSN="a1c30790-2072-4cb8-9bd7-10ffbaa4c5f6" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="20" TopBtm="T" BoardSN="a7a991a1-1bb1-4d68-a406-389c1afbc586" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="21" TopBtm="T" BoardSN="1860620d-6000-4159-9269-7941e2e59a3e" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="22" TopBtm="T" BoardSN="becb6932-2c14-4273-a2e3-658b39b464f6" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="23" TopBtm="T" BoardSN="78429b94-5aeb-4d7e-924e-d562751bd7a4" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="24" TopBtm="T" BoardSN="14e91d0f-740c-40e3-873c-455926f91742" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="25" TopBtm="T" BoardSN="8bb31992-3988-4d0c-84f8-e51f00b688af" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="26" TopBtm="T" BoardSN="ef284edd-924e-483e-9fc2-4ada0c5e6b3d" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="C400_26" TB="T" Type="06-212036-05" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="C01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C400_26_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C400_26_side.jpeg" X1="232.839283418077" Y1="42.270700616661" X2="" Y2="" Camera="1" Angle="0" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="232.839283418077" Y1="42.270700616661" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C400_26_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C400_26_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="27" TopBtm="T" BoardSN="ebebd685-4d84-461e-8fb8-b7b26a0c0227" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="28" TopBtm="T" BoardSN="9be3bc7f-828a-4dda-948e-729c88f9e5e3" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="29" TopBtm="T" BoardSN="9b618c8e-fd93-4067-a89b-6da9051cbff3" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="30" TopBtm="T" BoardSN="b889fad3-ec2a-47f1-a7f1-ce3afd95a65a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="31" TopBtm="T" BoardSN="296125bd-f65f-42c2-920f-0652b7add96a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="32" TopBtm="T" BoardSN="315e2fe1-4fa4-4d08-aa37-2e4663820808" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="33" TopBtm="T" BoardSN="c356f762-7457-4691-ba3a-3450989159f8" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="FL500_33" TB="T" Type="28-300461-03" PackageType=" " Status="FAIL" MachineDefect="Polarity" ConfirmDefect="" AI_result="" PartNo="SAW_SKY85902_NS_1-5">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@FL500_33_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@FL500_33_side.jpeg" X1="235.651629804573" Y1="101.620999523514" X2="" Y2="" Camera="1" Angle="90" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Polarity" X1="235.651629804573" Y1="101.620999523514" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@FL500_33_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@FL500_33_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="34" TopBtm="T" BoardSN="f068b40a-618a-4476-a5b6-b063f44ae839" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="35" TopBtm="T" BoardSN="06e34d68-a87d-4e23-8a5f-29deef7da213" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="36" TopBtm="T" BoardSN="cbe97b87-b7e9-4528-9e37-e124c0f2233d" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="37" TopBtm="T" BoardSN="c1eeae0e-7359-41f8-b300-be3febdcf9c4" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="38" TopBtm="T" BoardSN="e555b9fd-569a-483d-8f95-0b4aec8040ce" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="EF302_38" TB="T" Type="26-185050W01" PackageType=" " Status="FAIL" MachineDefect="Bridge" ConfirmDefect="" AI_result="" PartNo="C0201">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF302_38_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF302_38_side.jpeg" X1="227.084152156469" Y1="57.1399031457028" X2="" Y2="" Camera="1" Angle="0" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Bridge" X1="227.339152156469" Y1="57.1399031457028" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF302_38_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF302_38_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="39" TopBtm="T" BoardSN="259ff3ba-88ff-49d5-a065-9a488089931f" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="40" TopBtm="T" BoardSN="4091ff56-b0f3-44c9-94c1-70ca6ce6cb29" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="C317_40" TB="T" Type="138S00133-01" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="C01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C317_40_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C317_40_side.jpeg" X1="227.575562741427" Y1="70.0303707807317" X2="" Y2="" Camera="1" Angle="0" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="227.575562741427" Y1="70.0303707807317" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C317_40_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C317_40_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="41" TopBtm="T" BoardSN="74d86707-a9c1-4b26-b6d9-04a1e856742c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="42" TopBtm="T" BoardSN="1bfa9ac2-5bf1-4302-9e3f-74af4dd04a2e" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="43" TopBtm="T" BoardSN="5b874c26-f945-4548-8122-aab088fa885f" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="44" TopBtm="T" BoardSN="0f3341b8-fc61-4fd2-9d41-f2ce3c6cd60d" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="45" TopBtm="T" BoardSN="2189f615-cb60-484d-b01a-1902a9c12930" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="46" TopBtm="T" BoardSN="0c9fbc4e-2c6f-44bc-b92f-84f5ac6c0adc" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="L502_46" TB="T" Type="L502" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="C01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L502_46_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L502_46_side.jpeg" X1="220.75313191109" Y1="33.071609164152" X2="" Y2="" Camera="1" Angle="0" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="220.75313191109" Y1="33.071609164152" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L502_46_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L502_46_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="47" TopBtm="T" BoardSN="ee02edb4-26f0-4a36-9aae-4d4f90111997" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="48" TopBtm="T" BoardSN="14866342-433b-44b9-bab4-1213c0d52341" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="49" TopBtm="T" BoardSN="8c890520-77b9-4a8f-b638-3dba0765d14a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="50" TopBtm="T" BoardSN="f64c6065-070a-4693-8ca6-6a37ece73672" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="51" TopBtm="T" BoardSN="8240cff2-ed0b-4a2b-9beb-9b73090efe3c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="52" TopBtm="T" BoardSN="cc7ffd9c-090f-4cff-9a85-9e8b04fa4306" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="53" TopBtm="T" BoardSN="7acd9274-e883-4507-abfc-de93f2661aae" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="54" TopBtm="T" BoardSN="51e0df0e-0467-49e7-ba64-b981fd4896f6" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="C301_54" TB="T" Type="132S0436-01" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="C01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C301_54_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C301_54_side.jpeg" X1="216.32615869649" Y1="96.2391245291405" X2="" Y2="" Camera="1" Angle="0" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="216.32615869649" Y1="96.2391245291405" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C301_54_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C301_54_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="55" TopBtm="T" BoardSN="7b273c45-012b-4be9-bd45-aeda78dc9fd3" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="56" TopBtm="T" BoardSN="3d6814f8-e953-4342-863f-74ff8506256c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="57" TopBtm="T" BoardSN="ac1fdb8e-d0cd-4788-975d-d4dd6870583e" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="58" TopBtm="T" BoardSN="827590ec-f46e-42a6-891b-f75524037d46" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="59" TopBtm="T" BoardSN="f8a96ffc-0210-4b35-9c08-e7e10ac2ef37" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="60" TopBtm="T" BoardSN="be70ae29-4a01-4e87-90bb-393ae4b4a4f5" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="61" TopBtm="T" BoardSN="b2924ae5-2bb2-43c9-b94d-742a346717ac" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="62" TopBtm="T" BoardSN="7d959623-49b3-4ca6-90e5-6a61ea9713af" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="63" TopBtm="T" BoardSN="331df15c-1041-45bc-8c5d-ff378939c42b" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="64" TopBtm="T" BoardSN="fc094c8a-1070-409b-b1d6-7b7039393b06" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="65" TopBtm="T" BoardSN="0f77bf34-153d-4bfd-ac73-8e02b28c1f75" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="66" TopBtm="T" BoardSN="c4e164b2-6c6a-4438-8261-03545b515d2b" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="C509_66" TB="T" Type="18-100911-05" PackageType=" " Status="FAIL" MachineDefect="Shift" ConfirmDefect="" AI_result="" PartNo="R01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C509_66_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C509_66_side.jpeg" X1="213.617710993304" Y1="99.2432002400392" X2="" Y2="" Camera="1" Angle="90" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Shift" X1="213.617710993304" Y1="99.5082002400392" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C509_66_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C509_66_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="67" TopBtm="T" BoardSN="c948144d-2d69-4d55-89e8-8621d926ba65" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="68" TopBtm="T" BoardSN="040c08d2-a94d-4ff1-8a76-24be3969dd57" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="69" TopBtm="T" BoardSN="f993b39f-ad37-414f-9afa-6bb84d679f33" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="70" TopBtm="T" BoardSN="6aefe01a-ff53-45dd-a120-5e0de97d7332" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="71" TopBtm="T" BoardSN="2ffe45ab-fa01-4db4-a293-202615c04a38" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="72" TopBtm="T" BoardSN="7df3097c-317e-489f-956e-4660bc2ee05f" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="73" TopBtm="T" BoardSN="ab9d3321-d25b-4779-a63e-657ddc2bea20" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="74" TopBtm="T" BoardSN="92a620b4-173b-4beb-b910-c1420297e9ec" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="C514_74" TB="T" Type="18-100911-05" PackageType=" " Status="FAIL" MachineDefect="Shift" ConfirmDefect="" AI_result="" PartNo="C01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C514_74_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C514_74_side.jpeg" X1="206.222867092791" Y1="79.7420235029967" X2="" Y2="" Camera="1" Angle="90" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Shift" X1="206.222867092791" Y1="80.0070235029967" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C514_74_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C514_74_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="75" TopBtm="T" BoardSN="e6696bc2-2275-49a7-a2ba-03d424ed28c1" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="76" TopBtm="T" BoardSN="0feda93c-47f3-4ddf-8e99-f96901f9b662" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="77" TopBtm="T" BoardSN="fa557871-1d1b-4470-a3ca-c844a428f446" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="78" TopBtm="T" BoardSN="bd828e02-1395-406a-b2ce-792fc65ae107" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="79" TopBtm="T" BoardSN="d8dd9b0e-ea7b-4245-beac-6c5160874454" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="80" TopBtm="T" BoardSN="0a7f29f5-0820-4394-bda9-de11a29d0f82" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="81" TopBtm="T" BoardSN="fe5d8a36-e9d0-46a1-b060-36d523f747b1" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="82" TopBtm="T" BoardSN="a86af328-99c2-4ba2-9def-89f9ec0f3601" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="83" TopBtm="T" BoardSN="0211265b-bd5e-41bf-bceb-3caf7115a1bc" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="84" TopBtm="T" BoardSN="3818b2a4-583b-4645-9008-3836e1e8742e" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="85" TopBtm="T" BoardSN="341e5a10-4393-4524-be69-fcdeeaa3cea2" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="86" TopBtm="T" BoardSN="c97dd406-6851-498f-8854-892ec62a2326" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="87" TopBtm="T" BoardSN="fe169958-3556-4eba-ae62-0071315ded34" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="88" TopBtm="T" BoardSN="bd6aac36-aeda-44f1-8494-749e5dc043cc" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="89" TopBtm="T" BoardSN="1a417bde-401e-4f5f-b9a6-a7bba9f395d1" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="90" TopBtm="T" BoardSN="cc338d4a-f2f6-4004-bb5e-396629aac97e" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="91" TopBtm="T" BoardSN="71534b24-a0ef-4883-9e68-97d812d036b0" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="92" TopBtm="T" BoardSN="01b94afe-5569-44f2-a1b8-322802b8a0d4" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="93" TopBtm="T" BoardSN="0ed08516-e894-4dcb-b393-f5841153ab3b" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="94" TopBtm="T" BoardSN="2da72edb-92e9-4d44-a7df-7574080fdd9d" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="95" TopBtm="T" BoardSN="0a9ee3e1-04c3-49d2-8570-48998c7bf300" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="96" TopBtm="T" BoardSN="3bf47c4e-1313-4713-849d-8514d1f81272" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="97" TopBtm="T" BoardSN="7e598d9f-88b4-462e-921d-ead92b1e36ce" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="98" TopBtm="T" BoardSN="e1d9dc35-6b90-4421-9323-0c2fb2ddc115" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="99" TopBtm="T" BoardSN="eada678c-703c-4a3d-b2f4-3a1fccd5573c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="100" TopBtm="T" BoardSN="34a6b481-ef5a-4a59-b0b2-cd9dc0f7435a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="101" TopBtm="T" BoardSN="0415bdc1-48e5-49c6-8249-5f659b5cf174" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="102" TopBtm="T" BoardSN="cb1c1781-3d70-4a4f-b70c-82913bbc5ce3" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="103" TopBtm="T" BoardSN="3791ba30-076a-4112-931c-37e55ed01b94" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="104" TopBtm="T" BoardSN="2da25eef-0d1c-43f1-a0a7-e32020318641" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="105" TopBtm="T" BoardSN="8976cf55-57b7-46d4-9e79-1d624cc2636a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="106" TopBtm="T" BoardSN="7c7ab2b2-b1f9-41ef-9132-911521ade82a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="107" TopBtm="T" BoardSN="d72a088a-6d3a-498a-9c53-92582407a024" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="108" TopBtm="T" BoardSN="110c2256-9e49-41f4-bc0a-500d32166f68" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="109" TopBtm="T" BoardSN="5b063ac2-c261-4ad1-b10b-d65abdd9671b" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="110" TopBtm="T" BoardSN="751d374a-1b3b-48ab-9684-fc9a0dcd19a0" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="111" TopBtm="T" BoardSN="1c1cb104-2234-475a-90c2-b93ae77f7d37" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="112" TopBtm="T" BoardSN="c0874804-3d58-4da9-accd-a8dbec1611b8" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="113" TopBtm="T" BoardSN="bd1fb484-da77-4ecb-acc8-fa1e3f330888" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="114" TopBtm="T" BoardSN="eb6c3158-9ae4-4370-8769-47587b2b7faa" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="L511_114" TB="T" Type="L511" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="L01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L511_114_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L511_114_side.jpeg" X1="175.826188492569" Y1="49.0408234254455" X2="" Y2="" Camera="1" Angle="90" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="175.826188492569" Y1="49.0366567587787" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L511_114_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L511_114_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="115" TopBtm="T" BoardSN="33bcbaf5-00ed-4303-82bc-9ab1c2360e7e" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="116" TopBtm="T" BoardSN="d9c2020d-d0b0-4338-9ea4-627a8f4d2c48" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="117" TopBtm="T" BoardSN="b8674070-1772-443b-8b42-46bf495d7fac" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="118" TopBtm="T" BoardSN="600a95be-48e4-4e7b-a5cf-b5f5f9525425" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="119" TopBtm="T" BoardSN="c926c916-e52f-4af3-808c-5d2d483e5123" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="120" TopBtm="T" BoardSN="daa4f223-866e-4701-8ed0-7263621f9bb7" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="121" TopBtm="T" BoardSN="93bd392c-8c22-493b-93c1-4fde3752ab5c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="122" TopBtm="T" BoardSN="aedf66fa-50f2-4f65-b458-40c979478325" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="123" TopBtm="T" BoardSN="2b03ac62-0060-4e5a-99a3-687aacb3035b" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="124" TopBtm="T" BoardSN="81703920-2370-46b7-a635-53fe7bf0f19a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="125" TopBtm="T" BoardSN="f24518c6-bc0c-4e52-84f9-4a0a03b7d7ba" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="126" TopBtm="T" BoardSN="f1b3c664-9538-4971-bb60-195d54ccd389" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="127" TopBtm="T" BoardSN="ddaff5e9-9c04-4fb9-8441-14eee7956c8c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="128" TopBtm="T" BoardSN="5fb90679-b545-4cd6-8c2c-cc52f7e79ac8" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="129" TopBtm="T" BoardSN="7c90ae42-f228-4023-b8d4-dfe82f084fee" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="130" TopBtm="T" BoardSN="bbf9fdb9-dbc5-4838-8b45-28935f42a8c0" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="131" TopBtm="T" BoardSN="ad5aed22-9de6-4afb-b6de-c5da261952f1" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="132" TopBtm="T" BoardSN="1c10450b-eff0-4281-acec-5528f6b6f90c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="133" TopBtm="T" BoardSN="f967d014-f095-42b0-a4f2-9de287812585" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="134" TopBtm="T" BoardSN="e7ce2b0b-3cbd-48a9-ad30-383cb8b4bab6" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="135" TopBtm="T" BoardSN="1b8c220e-75e9-4c43-bb13-ef86c3851203" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="136" TopBtm="T" BoardSN="d99e94ed-bfae-43f7-84d2-d2623bf6fe67" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="137" TopBtm="T" BoardSN="543d3b93-f288-4c82-b1d3-88b578073d68" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="138" TopBtm="T" BoardSN="b39f35e1-1e96-40a1-89fa-315312b1dc03" Status="PASS" TotalComp="59" FailComp="0">
+</Board>
+<Board imulti="139" TopBtm="T" BoardSN="e4333ee9-dc59-474e-981a-5951d1d9481b" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="140" TopBtm="T" BoardSN="fbfc4fb7-6ad3-4d55-9a7c-f573523cba44" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="141" TopBtm="T" BoardSN="eba3741d-c977-48f0-bd2e-e14af10c2280" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="142" TopBtm="T" BoardSN="5390c2d2-310f-4008-aef3-0a27ea46bc97" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="143" TopBtm="T" BoardSN="29d79b09-34f3-4e04-a48e-7dcd1b46d405" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="144" TopBtm="T" BoardSN="6b16bfd7-98db-4666-93be-64246808f53e" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="145" TopBtm="T" BoardSN="e808288d-eea8-494a-a7a2-a84991db9357" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="146" TopBtm="T" BoardSN="c3d2f79d-e0e7-4893-bff9-cb3d2df082dc" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="147" TopBtm="T" BoardSN="9f3d1b37-1d66-4bac-acb7-f97393a12843" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="C313_147" TB="T" Type="138S00133-01" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="C01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C313_147_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C313_147_side.jpeg" X1="151.976605035184" Y1="42.487344405148" X2="" Y2="" Camera="1" Angle="270" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="151.976605035184" Y1="42.487344405148" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C313_147_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C313_147_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="148" TopBtm="T" BoardSN="8436c19f-4ba4-42f3-874d-9ff8b03c0a75" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="149" TopBtm="T" BoardSN="ce479665-c552-493d-a780-91a6012575ae" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="150" TopBtm="T" BoardSN="8829296e-cf20-4ed8-b716-8cac17a4ac22" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="L511_150" TB="T" Type="L511" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="L01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L511_150_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L511_150_side.jpeg" X1="153.416925063471" Y1="72.5024576468902" X2="" Y2="" Camera="1" Angle="90" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="153.416925063471" Y1="72.4982909802237" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L511_150_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L511_150_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="151" TopBtm="T" BoardSN="0fa1c3c3-b116-4091-823e-f731201b8d79" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="R401_151" TB="T" Type="R401" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="L01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_151_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_151_side.jpeg" X1="150.676187050264" Y1="73.8129911209918" X2="" Y2="" Camera="1" Angle="90" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="150.676187050264" Y1="73.8088244543252" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_151_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_151_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="152" TopBtm="T" BoardSN="a0d8a7e0-439a-46ea-bc26-145035bf3cf1" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="R401_152" TB="T" Type="R401" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="L01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_152_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_152_side.jpeg" X1="150.614258425241" Y1="81.6627425052518" X2="" Y2="" Camera="1" Angle="90" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="150.614258425241" Y1="81.658575838585" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_152_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_152_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="153" TopBtm="T" BoardSN="4953751b-5c92-40a4-848a-18cd06071c5f" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="154" TopBtm="T" BoardSN="d223adc6-deba-4c69-9e5f-20380b74b3c5" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="R401_154" TB="T" Type="R401" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="L01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_154_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_154_side.jpeg" X1="150.561828022461" Y1="97.3534906320172" X2="" Y2="" Camera="1" Angle="90" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="150.561828022461" Y1="97.3493239653505" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_154_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_154_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="155" TopBtm="T" BoardSN="d4b49274-7f5d-4a3e-a2bb-aaa5a6ed2ba2" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="156" TopBtm="T" BoardSN="ee1b9c45-fc3b-4ff3-a4d8-86f1f6728109" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="157" TopBtm="T" BoardSN="a74ffb71-2a37-410e-9319-db502128a9a0" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="158" TopBtm="T" BoardSN="97ae6037-4df2-44b9-83b0-9de0ca7ec664" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="159" TopBtm="T" BoardSN="2528cd61-b91d-4035-9290-968a9bdbd000" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="160" TopBtm="T" BoardSN="cc964685-9f62-4cbf-8196-7ff246a81b09" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="161" TopBtm="T" BoardSN="d49ea4ac-a2ad-4ebb-aa28-d9220d117c3f" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="162" TopBtm="T" BoardSN="2f3327d2-ec57-4b21-93b5-bc53bca85cdc" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="163" TopBtm="T" BoardSN="a9343197-229c-442d-be1c-f875158f6423" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="164" TopBtm="T" BoardSN="9d52fc36-3581-452e-9e76-312507db2e0b" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="165" TopBtm="T" BoardSN="c560b754-65c2-4e85-af77-3817553f1e30" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="166" TopBtm="T" BoardSN="954b56e8-5235-4e09-b911-cb81e595d730" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="167" TopBtm="T" BoardSN="fd99d1e2-30cc-434c-b6e3-6d1aff525777" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="168" TopBtm="T" BoardSN="5ecd770a-c17f-486b-b94d-05ad6172cab2" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="169" TopBtm="T" BoardSN="5d284abb-0cb5-4d3c-925c-117074b69de7" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="170" TopBtm="T" BoardSN="2e43d87b-f7c4-4fd8-a315-a5a31a5eedce" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="171" TopBtm="T" BoardSN="0f79af98-e68e-4151-b5fa-2170a6ab9f9a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="172" TopBtm="T" BoardSN="c698180b-44bf-4d10-af1a-00d5a27a28e4" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="173" TopBtm="T" BoardSN="be472ac9-d3db-426a-b58e-834ab41c9403" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="174" TopBtm="T" BoardSN="786dc46f-dfa6-40fe-a390-e019723c0366" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="175" TopBtm="T" BoardSN="bbd8b546-cfd8-4acc-aabb-ef111b68db7a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="176" TopBtm="T" BoardSN="0567115b-689c-4bcb-afea-731d403f5a48" Status="FAIL" TotalComp="60" FailComp="2">
+<Component CompName="C502_176" TB="T" Type="06-310106-07" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="C01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C502_176_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C502_176_side.jpeg" X1="133.189715171521" Y1="100.308875356509" X2="" Y2="" Camera="1" Angle="180" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="133.189715171521" Y1="100.308875356509" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C502_176_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C502_176_side.jpeg" WindowInfo="" Name="" />
+</Component>
+<Component CompName="C312_176" TB="T" Type="138S00133-01" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="C01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C312_176_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C312_176_side.jpeg" X1="132.358222897238" Y1="97.370181953336" X2="" Y2="" Camera="1" Angle="270" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="132.358222897238" Y1="97.370181953336" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C312_176_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C312_176_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="177" TopBtm="T" BoardSN="39849279-cff0-448a-b03f-d0e9aa2b93ab" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="178" TopBtm="T" BoardSN="b4f184a3-ad67-4d95-acbc-f919aaa0cd79" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="179" TopBtm="T" BoardSN="f3fd8f17-ba81-4ca5-b851-0d0254ae7240" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="180" TopBtm="T" BoardSN="460c038e-6c16-4849-af4b-e62affb2a270" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="181" TopBtm="T" BoardSN="e0985cc2-17ad-495c-854d-70cda4103024" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="182" TopBtm="T" BoardSN="2424c26e-eaca-425b-bd25-78d41944a5b6" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="183" TopBtm="T" BoardSN="9006131a-7d12-442e-b6fe-7996eb4ecf70" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="184" TopBtm="T" BoardSN="d7b4ecd7-cdcc-4c6b-8622-df8f89645fd6" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="185" TopBtm="T" BoardSN="299d5058-685e-4ad9-b65a-77e7b2c2909e" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="186" TopBtm="T" BoardSN="f975660e-b569-4b8f-a8b9-daf4e65a6ff1" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="187" TopBtm="T" BoardSN="4805b0c3-32b8-4e81-834a-a8046b91fc85" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="188" TopBtm="T" BoardSN="19e17c79-7bb6-40e9-ad77-46a65582b0bc" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="189" TopBtm="T" BoardSN="8ea94c76-87ca-4414-81c5-a130bebe0b60" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="190" TopBtm="T" BoardSN="428826f7-3149-4e93-b6e7-88f8d2b6eff1" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="191" TopBtm="T" BoardSN="c257b333-8c55-41ae-8e50-14201f3a73ca" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="192" TopBtm="T" BoardSN="ad23a719-de14-4ecc-8a0f-1e4dd3e0b0bf" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="193" TopBtm="T" BoardSN="cdda73d6-ce2b-484d-ad23-ec1778c39602" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="194" TopBtm="T" BoardSN="11a4fd28-8676-48af-a287-c3b6d4c34f1f" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="195" TopBtm="T" BoardSN="ad7c827f-0f8f-4caa-aa85-779dafe9badd" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="196" TopBtm="T" BoardSN="e14d7e27-1018-4751-ada3-62faa4c9ac95" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="197" TopBtm="T" BoardSN="85d84700-1a35-4829-a89d-c02885083376" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="198" TopBtm="T" BoardSN="4b93a564-8818-4ee3-a4e3-531fdc0e6887" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="199" TopBtm="T" BoardSN="7f148d3a-0831-4197-9f0b-0a9dfe4ebced" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="C321_199" TB="T" Type="C321" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="C01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C321_199_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C321_199_side.jpeg" X1="109.433860746584" Y1="25.3576061697205" X2="" Y2="" Camera="1" Angle="0" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="109.429694079917" Y1="25.3576061697205" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C321_199_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C321_199_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="200" TopBtm="T" BoardSN="6817524f-83a2-4429-9f53-9c19feab5658" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="201" TopBtm="T" BoardSN="c498e70f-42e6-47e2-9e2b-2bdfa1a10959" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="202" TopBtm="T" BoardSN="7d241fa8-becb-4535-a2d8-d70d6b67e349" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="203" TopBtm="T" BoardSN="0ee8d6f0-d915-4aaf-8e89-3b17a5f5573d" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="204" TopBtm="T" BoardSN="7824f663-eff9-4b1a-8098-600d69b18bf4" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="205" TopBtm="T" BoardSN="54ddb68f-6072-4ba5-abb6-4bf45bd42ee5" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="206" TopBtm="T" BoardSN="f95f9ae4-25ed-4d15-ae30-bcc7dbc70a29" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="207" TopBtm="T" BoardSN="8a9aeef4-fcee-48c5-baf7-618f239d3e88" Status="FAIL" TotalComp="60" FailComp="2">
+<Component CompName="C301_207" TB="T" Type="132S0436-01" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="C01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C301_207_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C301_207_side.jpeg" X1="107.28320717605" Y1="88.0640609538255" X2="" Y2="" Camera="1" Angle="0" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="107.28320717605" Y1="88.0640609538255" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C301_207_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C301_207_side.jpeg" WindowInfo="" Name="" />
+</Component>
+<Component CompName="L511_207" TB="T" Type="L511" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="L01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L511_207_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L511_207_side.jpeg" X1="111.351024410796" Y1="88.0733608304892" X2="" Y2="" Camera="1" Angle="90" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="111.351024410796" Y1="88.0691941638225" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L511_207_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@L511_207_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="208" TopBtm="T" BoardSN="7c1b992e-c54e-4b69-ab33-304017ff3803" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="209" TopBtm="T" BoardSN="bbc828b6-7ac2-4d67-a297-9ce30077fd31" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="210" TopBtm="T" BoardSN="db488ba7-790f-4152-85ea-32424e2acdc1" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="211" TopBtm="T" BoardSN="e2c90c7f-776b-40b6-b4c7-7059ad4839f1" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="212" TopBtm="T" BoardSN="94bbc001-1f22-44bc-8ab2-ada0bdf24403" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="213" TopBtm="T" BoardSN="a4f491cd-d42a-42fc-8f16-a33e71e0fa5a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="214" TopBtm="T" BoardSN="7929c800-5d96-4a6c-a5fb-1b5f68b4fd72" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="215" TopBtm="T" BoardSN="628c82f9-4cbc-4ebd-92d4-5697ed772ac8" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="216" TopBtm="T" BoardSN="152a85ad-233a-4eb8-b16c-2d4ebe3222f6" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="217" TopBtm="T" BoardSN="ed860a8c-f13b-472b-ac48-6e80825ff9b8" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="218" TopBtm="T" BoardSN="64b7c326-2fd1-4d6c-988f-b69dda3a24bd" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="219" TopBtm="T" BoardSN="0543ae5d-a7e7-488a-b317-26e14ac3ad1b" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="220" TopBtm="T" BoardSN="d6823f70-197c-4b36-9bda-03bfc340c2f6" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="221" TopBtm="T" BoardSN="81eb54fd-c965-47d9-90b3-e04c0e887d0b" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="222" TopBtm="T" BoardSN="d60d6e61-8d71-4e86-907b-e4f58d4d7c04" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="EF301_222" TB="T" Type="26-185050W01" PackageType=" " Status="FAIL" MachineDefect="Shift" ConfirmDefect="" AI_result="" PartNo="C0201">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF301_222_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF301_222_side.jpeg" X1="96.2755196864005" Y1="31.6494533179877" X2="" Y2="" Camera="1" Angle="180" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Shift" X1="96.2130196864005" Y1="31.6369533179878" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF301_222_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF301_222_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="223" TopBtm="T" BoardSN="0851004e-6774-4307-8e7d-12b71de37faa" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="224" TopBtm="T" BoardSN="450d8953-1021-4194-9216-17803d7102d3" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="225" TopBtm="T" BoardSN="f0eece3e-fb4f-4ef4-8bd2-a6213b866aca" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="226" TopBtm="T" BoardSN="0e292434-b493-4636-8d47-be6691b81e9a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="227" TopBtm="T" BoardSN="6af98d91-e293-49a8-aabc-75f0f48e94b6" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="228" TopBtm="T" BoardSN="079e14e6-0ba7-4897-97bd-52395248b301" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="229" TopBtm="T" BoardSN="017e1740-8890-4b12-8a18-8a1e0cf50869" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="230" TopBtm="T" BoardSN="73e0a492-c8d5-43a0-b8c7-d52586ca66af" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="231" TopBtm="T" BoardSN="cc4f7ff8-37ba-480a-bc9e-85547ff1c2e4" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="232" TopBtm="T" BoardSN="6689becc-716d-4de4-ad12-f154bdb22498" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="R401_232" TB="T" Type="R401" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="L01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_232_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_232_side.jpeg" X1="86.5014048898653" Y1="18.6867199139206" X2="" Y2="" Camera="1" Angle="90" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="86.5014048898653" Y1="18.6825532472539" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_232_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@R401_232_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="233" TopBtm="T" BoardSN="519ebdeb-e81f-455b-a62c-8cdad85a429c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="234" TopBtm="T" BoardSN="031f7de3-0e6d-4d6e-87cd-e0d306669190" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="235" TopBtm="T" BoardSN="ba2ba919-7f24-409d-a9ad-7c6a3e9c461c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="236" TopBtm="T" BoardSN="de50a0b5-2e60-4f22-99c8-008eb5fd05ae" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="237" TopBtm="T" BoardSN="4c039120-f2ef-474f-aea3-186016fb5901" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="238" TopBtm="T" BoardSN="7bfa9aa6-48b1-4208-8f3a-efd8f4d01512" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="239" TopBtm="T" BoardSN="960adf9c-8123-403f-bc3f-4c8dd6dc18f8" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="240" TopBtm="T" BoardSN="8629bf22-51d5-4172-9d5a-13ed2afbd13d" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="241" TopBtm="T" BoardSN="34521280-af3e-4e02-b7c8-bdb81b7b47d8" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="242" TopBtm="T" BoardSN="a57b528b-2c14-4315-8e0b-d36581dac3d4" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="243" TopBtm="T" BoardSN="562891a7-8f36-40d9-bea3-29cbfb8bf09e" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="244" TopBtm="T" BoardSN="6027ba5d-50f7-4e66-8f79-55b3bb88762e" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="245" TopBtm="T" BoardSN="427d068c-b049-4a2d-b909-c07328c013f7" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="246" TopBtm="T" BoardSN="73a685a9-7b44-47ba-82d9-2703842b8aac" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="247" TopBtm="T" BoardSN="0afd0358-52fd-4081-ac10-6a3abd804da2" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="248" TopBtm="T" BoardSN="20c5471d-613f-4894-83b7-44a937836d6f" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="249" TopBtm="T" BoardSN="85a4febf-23f5-46be-ada3-89cd2921a822" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="250" TopBtm="T" BoardSN="ebb032f2-b6a4-45f9-9bb3-6f5604ab4329" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="251" TopBtm="T" BoardSN="f74e79e3-444f-4292-b2c0-af68b2abbd48" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="252" TopBtm="T" BoardSN="1ec29627-acc3-47fb-aec8-97712db451b0" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="253" TopBtm="T" BoardSN="7071965c-f157-4ec8-8b49-e2cafa13b1d7" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="254" TopBtm="T" BoardSN="54c60df9-eb47-477a-9372-f3d149bf7b3d" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="255" TopBtm="T" BoardSN="dc0dd079-994f-46b0-add4-aa7d9ff77327" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="256" TopBtm="T" BoardSN="11ab4718-bde4-4341-9f28-ffee8ebe8a22" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="257" TopBtm="T" BoardSN="405c3fcc-358f-4ee7-998e-3ba1059a0bb1" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="258" TopBtm="T" BoardSN="86b74e32-302c-4912-9a10-87554c5beeae" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="259" TopBtm="T" BoardSN="3650c6d6-f5b3-47ea-a79c-73aaeef76a04" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="260" TopBtm="T" BoardSN="dbbd2674-b782-45dd-9b98-95717ec698af" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="261" TopBtm="T" BoardSN="c7a0c29e-252e-4f20-b52c-cdb441bebc14" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="262" TopBtm="T" BoardSN="888486fa-1961-4729-8f74-b067430a9691" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="263" TopBtm="T" BoardSN="55043ac7-decd-4383-9bf7-bd9bc0c70a48" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="264" TopBtm="T" BoardSN="01482586-161c-4a91-bce5-abd4ad3b8b78" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="265" TopBtm="T" BoardSN="fc7a1382-9701-4259-ada5-8218703c9e75" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="266" TopBtm="T" BoardSN="98d501a2-8955-4532-b167-9f4231698b1a" Status="FAIL" TotalComp="60" FailComp="2">
+<Component CompName="C323_266" TB="T" Type="132S0316-02" PackageType=" " Status="FAIL" MachineDefect="Shift" ConfirmDefect="" AI_result="" PartNo="C01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C323_266_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C323_266_side.jpeg" X1="62.2650232950215" Y1="26.7193926730868" X2="" Y2="" Camera="1" Angle="0" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Shift" X1="62.1775232950215" Y1="26.6943926730867" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C323_266_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C323_266_side.jpeg" WindowInfo="" Name="" />
+</Component>
+<Component CompName="EF300_266" TB="T" Type="26-185050W01" PackageType=" " Status="FAIL" MachineDefect="Shift" ConfirmDefect="" AI_result="" PartNo="C0201">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_266_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_266_side.jpeg" X1="61.137394701439" Y1="26.6800310883647" X2="" Y2="" Camera="1" Angle="180" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Shift" X1="61.074894701439" Y1="26.7050310883647" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_266_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_266_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="267" TopBtm="T" BoardSN="e29eec0a-51ce-4d25-a4e8-9e81ae6fae35" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="268" TopBtm="T" BoardSN="0dc46fd7-e08e-4590-b75e-c414aa9c2ea4" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="269" TopBtm="T" BoardSN="439d8a78-192d-4589-b317-4de242683ad3" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="270" TopBtm="T" BoardSN="73e2d20d-9500-42c6-9ada-2a2772712ad0" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="C505_270" TB="T" Type="18-100911-05" PackageType=" " Status="FAIL" MachineDefect="Shift" ConfirmDefect="" AI_result="" PartNo="C01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C505_270_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C505_270_side.jpeg" X1="67.3145190779407" Y1="62.8439590954085" X2="" Y2="" Camera="1" Angle="90" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Shift" X1="67.1645190779408" Y1="62.9539590954085" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C505_270_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C505_270_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="271" TopBtm="T" BoardSN="2a599c28-4cb5-4a77-a859-9c65c351e30f" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="272" TopBtm="T" BoardSN="dc48788c-a676-48d1-87d2-027568a7df53" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="273" TopBtm="T" BoardSN="09044a5e-ffa8-4608-bb82-f397d5b06d46" Status="PASS" TotalComp="59" FailComp="0">
+</Board>
+<Board imulti="274" TopBtm="T" BoardSN="2464d228-7126-4ed9-ae77-42c7a93f4f8b" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="275" TopBtm="T" BoardSN="613abadc-abe0-4605-9063-f5ba5429cd2f" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="276" TopBtm="T" BoardSN="6db47519-3f9d-4e9e-9cc7-6b9fd65617c6" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="277" TopBtm="T" BoardSN="a487cc3e-e820-4c54-87db-fb9a33f1344a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="278" TopBtm="T" BoardSN="939926a3-cb0e-4291-a8e8-018be002ea3c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="279" TopBtm="T" BoardSN="3634d808-806b-42e2-8fe0-d10466f48df1" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="C300_279" TB="T" Type="138S0685-01" PackageType=" " Status="FAIL" MachineDefect="Missing" ConfirmDefect="" AI_result="" PartNo="C0201">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C300_279_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C300_279_side.jpeg" X1="54.737196422372" Y1="48.8021484832787" X2="" Y2="" Camera="1" Angle="0" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Missing" X1="54.737196422372" Y1="48.8021484832787" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C300_279_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C300_279_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="280" TopBtm="T" BoardSN="b20fe042-0907-453c-88f8-44bcb86f3f7e" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="281" TopBtm="T" BoardSN="2ca93795-0bdc-489d-8491-06ba832bec2a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="282" TopBtm="T" BoardSN="e2809925-777b-4b9c-9d5c-48b9767843dc" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="283" TopBtm="T" BoardSN="bf6bb088-ffe0-4f92-80e1-3e5efd62fe5c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="284" TopBtm="T" BoardSN="ac6559f9-3425-4f9c-9e57-8c5e829296fa" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="285" TopBtm="T" BoardSN="93c5565a-80ac-40c1-be2b-4cf230d57972" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="286" TopBtm="T" BoardSN="19c8021d-d630-4e7c-95ca-cf04d3ab9854" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="U300_286" TB="T" Type="30-125485W01" PackageType=" " Status="FAIL" MachineDefect="Broken" ConfirmDefect="" AI_result="" PartNo="WLCSP567L_6_158X5_975MM">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@U300_286_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@U300_286_side.jpeg" X1="55.8775448167157" Y1="100.433554475368" X2="" Y2="" Camera="1" Angle="0" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Broken" X1="55.8775448167157" Y1="100.458554475368" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@U300_286_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@U300_286_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="287" TopBtm="T" BoardSN="adb13d3d-8858-4598-9190-9b3e3eb8b1aa" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="288" TopBtm="T" BoardSN="1d88778b-330b-47e6-a2a7-0f38769dd234" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="289" TopBtm="T" BoardSN="54429fb7-8af0-4e69-ae69-be366b87cc93" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="EF300_289" TB="T" Type="26-185050W01" PackageType=" " Status="FAIL" MachineDefect="Shift" ConfirmDefect="" AI_result="" PartNo="C0201">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_289_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_289_side.jpeg" X1="46.2481615974468" Y1="34.4641816748792" X2="" Y2="" Camera="1" Angle="180" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Shift" X1="46.1856615974468" Y1="34.5141816748792" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_289_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_289_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="290" TopBtm="T" BoardSN="fdb2d211-fc9a-485e-a6e9-f9db066b6bf9" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="291" TopBtm="T" BoardSN="4537e620-91c8-466b-a152-58272bafe821" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="292" TopBtm="T" BoardSN="d2e5b588-2a90-4324-8b67-7702da3c5b99" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="293" TopBtm="T" BoardSN="538bb603-ebab-4788-8fbf-fadbc14ffbe0" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="294" TopBtm="T" BoardSN="57f8bd35-4099-4825-8f17-28840001b0c0" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="295" TopBtm="T" BoardSN="fba49473-a3ff-4a6b-ab11-ad56e55fe091" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="296" TopBtm="T" BoardSN="0ac00359-a413-4ad0-a745-1faa1f15967b" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="297" TopBtm="T" BoardSN="b860fffe-580c-4ba1-849c-98f011b4cf96" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="298" TopBtm="T" BoardSN="d8cc65a2-f683-42e2-9b39-de4b004bc28c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="299" TopBtm="T" BoardSN="bcfc133a-9b38-41b0-8b83-b71d9e305402" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="300" TopBtm="T" BoardSN="5f1f8f80-4485-439f-b47e-ded57e6b5bfc" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="301" TopBtm="T" BoardSN="2e314e49-669d-4b33-bc28-20804872dd5a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="302" TopBtm="T" BoardSN="ca648f63-f907-4218-a763-3bf36df24a73" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="303" TopBtm="T" BoardSN="6d197464-0a2a-4cbe-b692-3552490d24ad" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="304" TopBtm="T" BoardSN="50fca86c-7c56-4fe5-8efa-4c8d5483f35f" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="305" TopBtm="T" BoardSN="9adeda8e-225c-4db6-8126-4b24a8112538" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="306" TopBtm="T" BoardSN="0906f7d0-2c73-4fee-ba22-5264673ebc10" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="307" TopBtm="T" BoardSN="c1edc23e-a0fa-407b-8651-d314ee51fb8d" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="308" TopBtm="T" BoardSN="f854af34-f405-47bb-961b-4ae8b7ecc91a" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="309" TopBtm="T" BoardSN="4e7559d5-036c-4206-9550-ad5b8b5a1b21" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="310" TopBtm="T" BoardSN="6ce044e6-3728-4737-a281-53e64cddb48c" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="311" TopBtm="T" BoardSN="4d30bd89-7b7a-456e-9b26-a5e0492b5726" Status="PASS" TotalComp="59" FailComp="0">
+</Board>
+<Board imulti="312" TopBtm="T" BoardSN="9061ccb2-d8c0-4b2f-9561-34f4907b6869" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="313" TopBtm="T" BoardSN="414817aa-216b-4e99-bad9-04b0ed8e3267" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="314" TopBtm="T" BoardSN="72a46ebf-1b8b-4348-a692-234de664eca1" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="315" TopBtm="T" BoardSN="8aae1d38-29cd-42f2-8d2b-59f2c5f1f2ac" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="316" TopBtm="T" BoardSN="5075e2ec-7c3c-433c-ae6c-44000f481d6b" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="EF300_316" TB="T" Type="26-185050W01" PackageType=" " Status="FAIL" MachineDefect="Shift" ConfirmDefect="" AI_result="" PartNo="C0201">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_316_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_316_side.jpeg" X1="31.256083970979" Y1="73.6909281530895" X2="" Y2="" Camera="1" Angle="180" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Shift" X1="31.006083970979" Y1="73.6909281530895" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_316_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_316_side.jpeg" WindowInfo="" Name="" />
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Shift" X1="31.193583970979" Y1="73.6909281530895" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_316_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_316_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="317" TopBtm="T" BoardSN="e5b5b001-6654-4a62-b965-d23605f82f11" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="318" TopBtm="T" BoardSN="3c80767e-9a3a-4a57-bed8-50143f58d543" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="319" TopBtm="T" BoardSN="b2c437f1-2027-4131-93a6-f4d421c72ce0" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="320" TopBtm="T" BoardSN="0fe3c7e6-612e-41d1-a01c-55772bc1d2bf" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="EF300_320" TB="T" Type="26-185050W01" PackageType=" " Status="FAIL" MachineDefect="Shift" ConfirmDefect="" AI_result="" PartNo="C0201">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_320_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_320_side.jpeg" X1="23.9932013605952" Y1="18.7005182055246" X2="" Y2="" Camera="1" Angle="180" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Shift" X1="23.9307013605952" Y1="18.7380182055246" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_320_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF300_320_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="321" TopBtm="T" BoardSN="fc6d7973-93aa-427d-ada4-caf3c28cba32" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="C308_321" TB="T" Type="132S0316-02" PackageType=" " Status="FAIL" MachineDefect="Shift" ConfirmDefect="" AI_result="" PartNo="C01005">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C308_321_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C308_321_side.jpeg" X1="23.894897350022" Y1="32.9887078617958" X2="" Y2="" Camera="1" Angle="180" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Shift" X1="23.832397350022" Y1="33.0637078617957" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C308_321_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@C308_321_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="322" TopBtm="T" BoardSN="493a2564-6d3b-447a-bbc5-a3b2a39825f5" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="323" TopBtm="T" BoardSN="52a8bcd4-f612-4e38-8d7f-b1df001af0c7" Status="FAIL" TotalComp="59" FailComp="1">
+<Component CompName="EF302_323" TB="T" Type="26-185050W01" PackageType=" " Status="FAIL" MachineDefect="Shift" ConfirmDefect="" AI_result="" PartNo="C0201">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF302_323_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF302_323_side.jpeg" X1="28.8117198581565" Y1="48.70575" X2="" Y2="" Camera="1" Angle="0" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Shift" X1="28.7492198581565" Y1="48.73075" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF302_323_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF302_323_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="324" TopBtm="T" BoardSN="88afdefd-6b1d-4fd8-875c-ec44d41d7fae" Status="FAIL" TotalComp="60" FailComp="1">
+<Component CompName="EF301_324" TB="T" Type="26-185050W01" PackageType=" " Status="FAIL" MachineDefect="Shift" ConfirmDefect="" AI_result="" PartNo="C0201">
+<CompImage>
+<Image PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF301_324_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF301_324_side.jpeg" X1="29.284103479248" Y1="54.951958928391" X2="" Y2="" Camera="1" Angle="180" />
+</CompImage>
+<Window Status="FAIL" AI_result="" ConfirmDefect="" MachineDefect="Shift" X1="29.221603479248" Y1="54.976958928391" X2="" Y2="" PicPath1="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF301_324_top.jpeg" PicPath2="2022-09-24/20220924000951/20220924000951_AVC243060AP357B7190_T@EF301_324_side.jpeg" WindowInfo="" Name="" />
+</Component>
+</Board>
+<Board imulti="325" TopBtm="T" BoardSN="04f7a643-be5d-46b3-ba87-4f2cb4e2644b" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="326" TopBtm="T" BoardSN="33b7b853-0aa8-43f0-9585-d8cd8ec83751" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="327" TopBtm="T" BoardSN="28bc1521-b000-4778-9457-2e3edf1fc571" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="328" TopBtm="T" BoardSN="9b1e9a80-9acd-45b0-9f7c-8195f751371e" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="329" TopBtm="T" BoardSN="a61a0f85-3a68-41d2-a78d-a0fc64dd2187" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+<Board imulti="330" TopBtm="T" BoardSN="f90c9910-b2ee-459c-a96c-7399f5ebe18d" Status="PASS" TotalComp="60" FailComp="0">
+</Board>
+</Panel>
