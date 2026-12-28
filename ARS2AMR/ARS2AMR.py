@@ -157,7 +157,8 @@ class ARS_func:
             references = {}
             for field in PICTURE_FIELDS:
                 reference = (element.get(field) or "").strip()
-                if not reference:
+                if not reference or reference.lower() == "none":
+                    element.set(field, "")
                     continue
                 name = ntpath.basename(reference)
                 if name in ("", ".", "..") or ":" in name:
@@ -249,7 +250,10 @@ class ARS_func:
     def move_error(self, source, destination, error):
         LOGGER.warning("%s: %s; moving XML to %s", source, error, destination)
         destination.mkdir(parents=True, exist_ok=True)
-        shutil.move(str(source), str(destination / source.name))
+        target = destination / source.name
+        if target.exists():
+            target = destination / f"{source.stem[:100]}.{uuid4().hex}{source.suffix}"
+        shutil.move(str(source), str(target))
 
     def run(self, scan_date=None, time_range=None):
         if time_range is None:

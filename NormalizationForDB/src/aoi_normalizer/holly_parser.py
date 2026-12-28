@@ -112,7 +112,7 @@ def parse_holly_xml(content: bytes, config: Config) -> list[PanelResult]:
     strict = config.runtime.strict_xml_attributes
     try:
         root = ET.fromstring(content)
-    except (ET.ParseError, LookupError) as error:
+    except (ET.ParseError, LookupError, ValueError) as error:
         raise DataError(f"Invalid XML: {error}") from error
     # Accommodate exports with a default XML namespace.
     for element in root.iter():

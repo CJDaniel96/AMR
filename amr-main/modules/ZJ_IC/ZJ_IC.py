@@ -4,8 +4,6 @@ from pathlib import Path
 from PIL import Image
 from torchvision import transforms
 from torchvision.models import MobileNetV2
-from torch.utils.data import DataLoader
-from torch.nn import functional as F
 
 
 class ZJ_IC:
@@ -26,10 +24,23 @@ class ZJ_IC:
         self.configs = self._get_configs()
         self.cls_model_path = Path(__file__).parent / self.configs['cls_model_path']
         self.model = MobileNetV2(num_classes=self.configs['num_classes'])
-        self.model.load_state_dict(torch.load(self.cls_model_path))
-        self.model.cuda()
         self.device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
-        
+        self.model.load_state_dict(torch.load(self.cls_model_path, map_location="cpu"))
+        self.model.to(self.device).eval()
+        self.transform = transforms.Compose([
+            transforms.Resize((224, 224)),
+            transforms.ToTensor(),
+            transforms.Normalize(mean=self.configs["mean"], std=self.configs["std"]),
+        ])
+
+    @torch.inference_mode()
+    def cls_predict(self, image_path):
+        with Image.open(image_path) as image:
+            inputs = self.transform(image.convert("RGB")).unsqueeze(0).to(self.device)
+        index = self.model(inputs).argmax(dim=1).item()
+        label = self.configs["classes_name"][index]
+        return ("OK" if label == "OK" else "NG"), label
+
     def _get_configs(self):
         """
         Load configuration parameters from 'configs.json'.
@@ -41,63 +52,9 @@ class ZJ_IC:
         with open(configs_file, 'r') as f:
             configs = json.load(f)
         return configs
-        
-    def cls_predict(self, image_path):
-        """
-        Perform image classification on an image using the MobileNetV2 model.
 
-        Args:
-            image_path (str): Path to the input image.
+    required_views = ("top", "side")
 
-        Returns:
-            tuple: A tuple containing the classification result ('OK' or 'NG') and the specific defect type.
-        """
-        transform = transforms.Compose([
-            transforms.Resize((224, 224)), 
-            transforms.ToTensor(), 
-            transforms.Normalize(
-            mean=self.configs['mean'], 
-            std=self.configs['std'])]
-        )
-
-        # Read image and run prepro
-        image = Image.open(image_path).convert("RGB")
-        image_tensor = transform(image)
-        image_tensor = image_tensor.unsqueeze(0)
-        image = DataLoader(
-            image_tensor,
-            batch_size=1,
-            shuffle=False
-        )
-        for inputs in image:
-            inputs = inputs.to(self.device)
-            outputs = self.model(inputs)
-            outputs = F.softmax(outputs, dim=1)
-            p, preds = torch.max(outputs, 1)
-        if self.configs['classes_name'][preds[0]]=='OK':
-            return 'OK', 'OK'
-        else:
-            return 'NG', self.configs['classes_name']
-        
     def predict(self, data):
-        """
-        Perform image classification prediction on input data.
-
-        Args:
-            data (dict): Input data containing the 'top' and 'side' image paths.
-
-        Returns:
-            tuple: A tuple containing the classification result ('OK' or 'NG') and the specific defect type.
-        """
-        top = data["top"]
-        side = data["side"]
-        
-        result_top, defect_top = self.cls_predict(top)
-        if result_top == 'OK':
-            result_side, defect_side = self.cls_predict(side)
-            if result_side == 'OK':
-                return 'OK', 'OK'
-            else:
-                return result_side, defect_side
-        else:
-            return result_top, defect_top     
+        top = self.cls_predict(data["top"])
+        return self.cls_predict(data["side"]) if top[0] == "OK" else top

@@ -1,55 +1,41 @@
-from watchdog.observers import Observer
-from watchdog.events import FileSystemEventHandler
 from pathlib import Path
-from libs.utils import Logger
-from libs.utils import load_module
-from datetime import datetime
 
+from watchdog.events import FileSystemEventHandler
+from watchdog.observers import Observer
 
-path_reference = None
-time_reference = datetime.now()
+from libs.utils import Logger, load_module
 
 
 class FileHandler(FileSystemEventHandler):
-    def __init__(self, modules, module_path, rlock) -> None:
+    def __init__(self, modules, name, module_path, lock):
         self.modules = modules
+        self.name = name
         self.module_path = module_path
-        self.rlock = rlock
-    
-    def on_modified(self, event):
-        global path_reference, time_reference
-        if event.is_directory:
+        self.lock = lock
+
+    def on_any_event(self, event):
+        if event.is_directory or event.event_type not in {"created", "modified", "moved"}:
             return
-        file_path = Path(event.src_path)
-        if file_path.suffix not in ['.py', '.json', '.pt', '.pth']:
+        path = Path(event.dest_path if event.event_type == "moved" else event.src_path)
+        if path.suffix.lower() not in {".py", ".json", ".pt", ".pth"}:
             return
-        parts = file_path.parts
-        time_now = datetime.now()
-        for module_name in self.modules:
-            if module_name in parts:
-                if path_reference == str(file_path) and (time_now - time_reference).seconds < 1:
-                    Logger.info(f"Detected change in {str(file_path)}")
-                    self.rlock.acquire()
-                    Logger.info(f"Reloading module {module_name}")
-                    self.modules[module_name] = load_module(module_name, self.module_path)
-                    self.rlock.release()
-                    Logger.info(f"Module {module_name} reloaded")
-                path_reference = str(file_path)
-                time_reference = datetime.now()
-
-                return
+        with self.lock:
+            try:
+                self.modules[self.name] = load_module(self.name, self.module_path)
+            except Exception:
+                Logger.exception(f"Reload failed for {self.name}, keeping previous model")
+            else:
+                Logger.info(f"Reloaded {self.name} after change to {path}")
 
 
-def watch_files(modules_dictary, modules, rlock):
+def watch_files(paths, modules, lock):
     observer = Observer()
-    for key in modules_dictary:
-        module_folder = Path(modules_dictary[key]).parent
-        observer.schedule(FileHandler(modules, modules_dictary[key], rlock), str(module_folder), recursive=True)
-
+    for name, path in paths.items():
+        handler = FileHandler(modules, name, path, lock)
+        observer.schedule(handler, str(Path(path).parent), recursive=True)
     observer.start()
     try:
-        while True:
-            pass
-    except KeyboardInterrupt:
+        observer.join()
+    finally:
         observer.stop()
-    observer.join()
+        observer.join()

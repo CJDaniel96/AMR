@@ -15,6 +15,8 @@ class ZJ_ChipRC:
         model (YOLO): The Ultralytics YOLO model for object detection.
         device (torch.device): The device on which the model is loaded.
     """
+    required_views = ("side",)
+
     def __init__(self) -> None:
         """
         Initialize the ZJ_ChipRC instance.
@@ -53,7 +55,7 @@ class ZJ_ChipRC:
             source=image_path, conf=0.25, device=self.device, verbose=False
         )[0]
         cls_list = {result.names[int(idx)] for idx in result.boxes.cls.tolist()}
-        comp_name = Path(image_path).name.split('@')[1].split('_')[0]
+        comp_name = Path(image_path).name.rsplit('@', 1)[-1].split('_')[0]
         if len(cls_list) == 1 and self.configs['ok_label'] in cls_list:
             return 'OK', 'OK'
         elif 'Missing' in cls_list:

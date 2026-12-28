@@ -303,3 +303,8 @@ def test_malformed_image_filenames_are_still_rejected(config, xml_factory, filen
     image.set("PicPath2", "")
     with pytest.raises(DataError, match="image filename"):
         parse_holly_xml(ET.tostring(root), config)
+
+
+def test_unsupported_multibyte_encoding_follows_data_error_policy(config):
+    with pytest.raises(DataError, match="Invalid XML"):
+        parse_holly_xml(b'<?xml version="1.0" encoding="big5"?><Panel/>', config)
