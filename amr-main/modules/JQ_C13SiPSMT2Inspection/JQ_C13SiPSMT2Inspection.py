@@ -1,7 +1,8 @@
-"""Inspect the nearest centered YOLO detection with a trained AnomalyDINO."""
+"""Route each AOI component to its own AnomalyDINO model."""
 
 import json
 import math
+from functools import cached_property
 from pathlib import Path
 
 import torch
@@ -36,7 +37,7 @@ def centered_box(result, tolerance):
 
 
 class DinoInspector:
-    def __init__(self, path, device):
+    def __init__(self, path, device, component):
         self.device = device
         self.threshold = None
         if path.is_dir():
@@ -44,6 +45,8 @@ class DinoInspector:
             from anomalib.models.image.anomaly_dino.torch_model import AnomalyDINOModel
 
             meta = json.loads((path / "config.json").read_text(encoding="utf-8-sig"))
+            if meta.get("component", component) != component:
+                raise ValueError(f"Expected {component} memory bank in {path}")
             self.size = meta["size"]
             self.threshold = float(meta["threshold"])
             if not math.isfinite(self.threshold) or self.size <= 0:
@@ -85,8 +88,6 @@ class DinoInspector:
 
 class JQ_C13SiPSMT2Inspection:
     def __init__(self):
-        from ultralytics import YOLO
-
         root = Path(__file__).parent
         self.configs = cfg = json.loads((root / "configs.json").read_text(encoding="utf-8-sig"))
         self.view = cfg["view"]
@@ -99,24 +100,55 @@ class JQ_C13SiPSMT2Inspection:
         if not 0 < cfg["confidence"] <= 1:
             raise ValueError("confidence must be in (0, 1]")
         self.device = "cuda:0" if torch.cuda.is_available() else "cpu"
-        weights = root / cfg["yolo_model_path"]
-        if not weights.is_file():
-            raise FileNotFoundError(weights)
-        self.yolo = YOLO(weights)
-        self.dino = DinoInspector(root / cfg["anomaly_model_path"], self.device)
+        self.weights = root / cfg["yolo_model_path"]
+        self.routes = {}
+        self.inspectors = {}
+        for key, spec in cfg["components"].items():
+            for name in (key, *spec["aliases"]):
+                if name in self.routes:
+                    raise ValueError(f"Duplicate component name: {name}")
+                self.routes[name] = key
+            self.inspectors[key] = DinoInspector(root / spec["anomaly_model_path"], self.device, key)
+
+    def matches(self, component):
+        # inspect_panel has already removed only the final board number.
+        return component["comp_name"] in self.routes
+
+    @cached_property
+    def yolo(self):
+        # Full-frame components do not require a detector.
+        from ultralytics import YOLO
+
+        if not self.weights.is_file():
+            raise FileNotFoundError(self.weights)
+        return YOLO(self.weights)
+
+    @cached_property
+    def class_ids(self):
+        return {name: index for index, name in self.yolo.names.items()}
 
     def predict(self, data):
+        key = self.routes[data["comp_name"]]
+        target = self.configs["components"][key]["yolo_class"]
         path = data[self.view]
         with Image.open(path) as source:
             image = source.convert("RGB")
-        result = self.yolo.predict(
-            source=image, conf=self.configs["confidence"], classes=self.configs["target_classes"],
-            device=self.device, verbose=False,
-        )[0]
-        box = centered_box(result, self.configs["center_tolerance"])
-        if box is None:
-            return "NG", "OffCenter" if len(result.boxes) else "Missing"
-        anomalous, score = self.dino.classify(image.crop(box))
-        Logger.debug("AnomalyDINO %s box=%s score=%.6f threshold=%s",
-                     path, box, score, self.dino.threshold)
+        box = None
+        if target is not None:
+            if target not in self.class_ids:
+                raise ValueError(f"Missing YOLO class {target!r} in {self.weights}")
+            class_id = self.class_ids[target]
+            result = self.yolo.predict(
+                source=image, conf=self.configs["confidence"], classes=[class_id],
+                device=self.device, verbose=False,
+            )[0]
+            box = centered_box(result, self.configs["center_tolerance"])
+            if box is None:
+                return "NG", "OffCenter" if len(result.boxes) else "Missing"
+            image = image.crop(box)
+
+        dino = self.inspectors[key]
+        anomalous, score = dino.classify(image)
+        Logger.debug("AnomalyDINO %s model=%s box=%s score=%.6f threshold=%s",
+                     path, key, box, score, dino.threshold)
         return ("NG", "Anomaly") if anomalous else ("OK", "OK")

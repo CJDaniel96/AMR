@@ -74,7 +74,11 @@ class AMR(Thread):
 
     def _inference(self, component):
         for name, model in self.modules.items():
-            if (component["part_no"] not in model.configs["pkg_type"]
+            matches = getattr(model, "matches", None)
+            if matches is not None:
+                if not matches(component):
+                    continue
+            elif (component["part_no"] not in model.configs["pkg_type"]
                     or component["machine_defect"] not in model.configs["ai_defect"]):
                 continue
             required = getattr(model, "required_views", ("top", "side"))

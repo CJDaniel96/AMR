@@ -1,10 +1,57 @@
 {
-    "pkg_type": ["R0603"],
-    "ai_defect": ["Wrong Part", "Shift", "Missing"],
     "view": "top",
     "yolo_model_path": "models/best.pt",
     "confidence": 0.25,
-    "target_classes": null,
-    "center_tolerance": [0.10, 0.10],
-    "anomaly_model_path": "models/R0603"
+    "center_tolerance": [
+        0.1,
+        0.1
+    ],
+    "components": {
+        "J390X": {
+            "aliases": [
+                "J3901",
+                "J3902"
+            ],
+            "yolo_class": "J390X",
+            "anomaly_model_path": "models/anomalydino/J390X"
+        },
+        "J3900": {
+            "aliases": [],
+            "yolo_class": "J3900",
+            "anomaly_model_path": "models/anomalydino/J3900"
+        },
+        "J5000": {
+            "aliases": [
+                "J5000_RF"
+            ],
+            "yolo_class": "J5000",
+            "anomaly_model_path": "models/anomalydino/J5000"
+        },
+        "J5001": {
+            "aliases": [
+                "J5001_RF"
+            ],
+            "yolo_class": "J5001",
+            "anomaly_model_path": "models/anomalydino/J5001"
+        },
+        "NE": {
+            "aliases": [
+                "NE_GND_SPRING"
+            ],
+            "yolo_class": "NE",
+            "anomaly_model_path": "models/anomalydino/NE"
+        },
+        "NW": {
+            "aliases": [
+                "NW_GND_SPRING"
+            ],
+            "yolo_class": "NW",
+            "anomaly_model_path": "models/anomalydino/NW"
+        },
+        "U3300": {
+            "aliases": [],
+            "yolo_class": null,
+            "anomaly_model_path": "models/anomalydino/U3300"
+        }
+    }
 }
