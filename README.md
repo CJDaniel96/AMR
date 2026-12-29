@@ -40,10 +40,12 @@ uv run --locked python -m pytest -q
 
 ## 三個資料夾的串接方式
 
+確認三份設定檔的路徑後，可依序雙擊 NormalizationForDB、amr-main、ARS2AMR 各自的 `start.bat`，先啟動下游監控。每個視窗可用 Ctrl+C 停止。AMR 的 `start.bat` 會安裝 AnomalyDINO 選用依賴，載入哪些模組仍由 `configs.json` 決定。若只要掃描一次，請在專案根目錄執行 `.\ARS2AMR\start.bat --once`。
+
 | 階段 | 入口 | 輸入與輸出 |
 | --- | --- | --- |
-| ARS2AMR | `uv run --locked python ARS2AMR/ARS2AMR.py --once` | 掃描當日日期目錄，先複製影像到 `folder_sfcTemp`，再發布 XML 到 `folder_AMR`。成功後會刪除來源 XML。 |
-| amr-main | `amr-main\amr_main.bat` | `input_xml_folder` 對應上游的 `folder_AMR`，`sfctemp_folder` 對應 `folder_sfcTemp`。推論後在 `output_xml_folder` 發布 XML，寫入元件及面板訊號檔，再刪除輸入 XML。 |
+| ARS2AMR | `ARS2AMR\start.bat` | 掃描當日日期目錄，先複製影像到 `folder_sfcTemp`，再發布 XML 到 `folder_AMR`。成功後會刪除來源 XML。 |
+| amr-main | `amr-main\start.bat` | `input_xml_folder` 對應上游的 `folder_AMR`，`sfctemp_folder` 對應 `folder_sfcTemp`。推論後在 `output_xml_folder` 發布 XML，寫入元件及面板訊號檔，再刪除輸入 XML。 |
 | NormalizationForDB | `NormalizationForDB\start.bat` | 若要處理推論結果，將 `paths.input` 指向上一步的 `output_xml_folder`。成功後會歸檔 XML，並輸出 OK／NG CSV。 |
 
 根目錄的 `main.py` 只是範例。三個階段各自啟動，部署前請核對各自設定檔的路徑。AMR 啟動時會載入所有設定的模型，任一載入失敗會停止啟動。執行中更新模型失敗會保留前一版。

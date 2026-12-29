@@ -12,11 +12,11 @@ set "AOI_CONFIG=%~dp0config\zj_z36_holly.json"
 if not "%~1"=="" set "AOI_CONFIG=%~f1"
 if not exist "%AOI_CONFIG%" goto config_missing
 
-uv sync --locked --no-dev
+uv sync --locked --no-dev --inexact
 if errorlevel 1 goto sync_error
 
 echo Starting recursive XML monitoring. Press Ctrl+C to stop.
-uv run --locked --no-sync aoi-normalizer --config "%AOI_CONFIG%" --watch
+uv run --no-sync aoi-normalizer --config "%AOI_CONFIG%" --watch
 set "AOI_EXIT_CODE=%ERRORLEVEL%"
 if not "%AOI_EXIT_CODE%"=="0" pause
 popd
