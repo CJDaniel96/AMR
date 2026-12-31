@@ -1,5 +1,8 @@
 {
+    "ai_defect": ["*"],
+    "exclude_machine_defects": ["Polarity", "Wrong_Part"],
     "view": "top",
+    "rotate_clockwise": 90,
     "yolo_model_path": "models/best.pt",
     "confidence": 0.25,
     "center_tolerance": [

@@ -40,10 +40,10 @@ def inspector(rows):
 
 
 def sample(tmp_path):
-    path = tmp_path / "元件.png"
+    path = tmp_path / "元件_top.png"
     image = Image.new("RGB", (200, 100))
     image.paste("red", (90, 45, 110, 55))
-    image.save(path)
+    image.transpose(Image.Transpose.ROTATE_90).save(path)
     return {"top": path, "comp_name": "J3901"}
 
 
@@ -102,8 +102,8 @@ def test_xml_component_routing(name, key, tmp_path):
     sample(tmp_path)
     tree = ET.ElementTree(ET.fromstring(f"""<Panel><Board imulti="4">
         <Component CompName="{name}_4" PartNo="CON-F19RTSM-4MT-P3-FH80AP" MachineDefect="Shift">
-            <CompImage><Image PicPath1="元件.png" PicPath2=""/></CompImage>
-            <Window PicPath1="元件.png"/>
+            <CompImage><Image PicPath1="元件_top.png" PicPath2=""/></CompImage>
+            <Window PicPath1="元件_top.png"/>
         </Component></Board></Panel>"""))
     inspect_panel(tree, tmp_path, worker._inference)
     component = tree.find(".//Component")
@@ -134,3 +134,70 @@ def test_missing_class_is_configuration_error(tmp_path):
     with pytest.raises(ValueError, match="J390X"):
         model.predict(sample(tmp_path))
     model.yolo.predict.assert_not_called()
+
+
+@pytest.mark.parametrize(("degrees", "size", "corner"), [
+    (0, (3, 2), (0, 0)), (90, (2, 3), (1, 0)),
+    (180, (3, 2), (2, 1)), (270, (2, 3), (0, 2)),
+])
+def test_side_in_first_slot_and_clockwise_rotation(tmp_path, degrees, size, corner):
+    model = inspector([])
+    model.view = "side"
+    model.rotation = degrees
+    path = tmp_path / "part_SiDe.PNG"
+    image = Image.new("RGB", (3, 2))
+    image.putpixel((0, 0), (255, 0, 0))
+    image.save(path)
+    model.inspectors["U3300"].classify.return_value = (False, .1)
+    data = {"top": path, "side": tmp_path / "part_top.png", "comp_name": "U3300"}
+    assert model.predict(data) == ("OK", "OK")
+    actual, = model.inspectors["U3300"].classify.call_args.args
+    assert actual.size == size
+    assert actual.getpixel(corner) == (255, 0, 0)
+
+
+def test_rotation_before_yolo_in_second_slot(tmp_path):
+    model = inspector([])
+    data = sample(tmp_path)
+    data["side"] = data.pop("top")
+    model.predict(data)
+    assert model.yolo.predict.call_args.kwargs["source"].size == (200, 100)
+
+
+@pytest.mark.parametrize("paths", [("x_side.jpg", ""), ("x.jpg", ""), ("x_top.jpg", "y_top.jpg")])
+def test_missing_or_ambiguous_light_is_uncovered(paths):
+    model = inspector([])
+    worker = AMR.__new__(AMR)
+    worker.modules = {type(model).__name__: model}
+    data = dict(top=paths[0], side=paths[1], comp_name="J3901", machine_defect="Shift",
+                ai_defect="AI_NC", is_covered="False")
+    worker._inference(data)
+    assert data["ai_defect"] == "AI_NC" and data["is_covered"] == "False"
+    model.yolo.predict.assert_not_called()
+
+
+@pytest.mark.parametrize("defect", ["Polarity", "Wrong_Part", " wrong Part "])
+def test_excluded_machine_defect_skips_inference(defect):
+    model = inspector([])
+    worker = AMR.__new__(AMR)
+    worker.modules = {type(model).__name__: model}
+    with patch.object(model, "predict") as predict:
+        worker._inference({"comp_name": "J3901", "machine_defect": defect})
+        predict.assert_not_called()
+
+
+def test_machine_defect_allowlist():
+    model = inspector([])
+
+    def accepts(name):
+        return model.matches({"comp_name": "J3901", "machine_defect": name})
+
+    assert all(accepts(name) for name in ["Missing", "Shift", "No Solder", "New_Defect"])
+    with patch("json.loads", return_value={
+        **model.configs, "ai_defect": ["No Solder", "Missing", "Polarity"]
+    }):
+        model = inspector([])
+    assert accepts("No_Solder") and accepts("Missing")
+    assert not accepts("Shift") and not accepts("Polarity")
+    model.allowed_defects.clear()
+    assert not accepts("Missing")

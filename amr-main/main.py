@@ -85,7 +85,11 @@ class AMR(Thread):
             if any(not component[view] for view in required):
                 Logger.warning(f"Missing required view for {name}: {component['comp_name']}")
                 return
-            result, defect = model.predict(component)
+            prediction = model.predict(component)
+            if prediction is None:
+                # The module could not identify the required input. Preserve AI_NC.
+                return
+            result, defect = prediction
             if result not in ("OK", "NG") or not isinstance(defect, str):
                 raise ValueError(f"Invalid prediction from {name}: {(result, defect)}")
             component.update(ai_result=result, ai_defect=defect, is_covered="True",

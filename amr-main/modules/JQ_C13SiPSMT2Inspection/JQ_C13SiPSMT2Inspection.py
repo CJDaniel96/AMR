@@ -86,14 +86,31 @@ class DinoInspector:
         return score > self.threshold, score
 
 
+def defect_name(value):
+    return "_".join(value.casefold().split())
+
+
+def defect_list(cfg, key, default):
+    values = cfg.get(key, default)
+    if not isinstance(values, list) or not all(isinstance(v, str) and v.strip() for v in values):
+        raise ValueError(f"{key} must be a list of non-empty strings")
+    return {defect_name(v) for v in values}
+
+
 class JQ_C13SiPSMT2Inspection:
     def __init__(self):
         root = Path(__file__).parent
         self.configs = cfg = json.loads((root / "configs.json").read_text(encoding="utf-8-sig"))
+        self.allowed_defects = defect_list(cfg, "ai_defect", ["*"])
+        self.excluded_defects = defect_list(cfg, "exclude_machine_defects", [])
         self.view = cfg["view"]
         if self.view not in ("top", "side"):
             raise ValueError("view must be top or side")
-        self.required_views = (self.view,)
+        # Either XML slot may hold the requested light.
+        self.required_views = ()
+        self.rotation = cfg.get("rotate_clockwise", 0)
+        if type(self.rotation) is not int or self.rotation not in (0, 90, 180, 270):
+            raise ValueError("rotate_clockwise must be 0, 90, 180 or 270")
         tx, ty = cfg["center_tolerance"]
         if not (0 <= tx <= 0.5 and 0 <= ty <= 0.5):
             raise ValueError("center_tolerance values must be between 0 and 0.5")
@@ -112,7 +129,11 @@ class JQ_C13SiPSMT2Inspection:
 
     def matches(self, component):
         # inspect_panel has already removed only the final board number.
-        return component["comp_name"] in self.routes
+        if component["comp_name"] not in self.routes:
+            return False
+        defect = defect_name(component["machine_defect"])
+        return (defect not in self.excluded_defects
+                and ("*" in self.allowed_defects or defect in self.allowed_defects))
 
     @cached_property
     def yolo(self):
@@ -130,9 +151,21 @@ class JQ_C13SiPSMT2Inspection:
     def predict(self, data):
         key = self.routes[data["comp_name"]]
         target = self.configs["components"][key]["yolo_class"]
-        path = data[self.view]
+        paths = [data.get(slot) for slot in ("top", "side")]
+        matches = {path for path in paths if path and
+                   Path(path).stem.lower().endswith("_" + self.view)}
+        if len(matches) != 1:
+            Logger.warning("Expected one _%s image for %s, got paths=%s",
+                           self.view, data["comp_name"], paths)
+            return None
+        path = matches.pop()
         with Image.open(path) as source:
             image = source.convert("RGB")
+        original_size = image.size
+        if self.rotation:
+            image = image.rotate(-self.rotation, expand=True)
+        Logger.debug("Input %s view=%s rotate_clockwise=%d size=%s -> %s",
+                     path, self.view, self.rotation, original_size, image.size)
         box = None
         if target is not None:
             if target not in self.class_ids:
